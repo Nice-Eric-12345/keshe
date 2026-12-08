@@ -1,0 +1,25 @@
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 向量库与构建缓存
+vector_db/
+.kb_manifest.json
+
+# 知识库文档，自行构建放入，里面放自己的知识库文件
+knowledge_base/
+
+# 本地数据
+data/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 环境变量
+.env
