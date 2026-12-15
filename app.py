@@ -1,4 +1,4 @@
-"""本地知识库问答（Streamlit 网页版）。
+"""RAG本地知识库问答
 
 启动：
     streamlit run app.py
@@ -121,7 +121,7 @@ if st.sidebar.button("🔄 重建知识库", use_container_width=True, type="pri
 
 st.sidebar.divider()
 
-# 用平铺小标题代替 st.expander：expander 的箭头图标在字体异常时会糊成 "_arrow"
+
 st.sidebar.markdown("##### ➕ 添加文档")
 uploaded = st.sidebar.file_uploader(
     "选择文件",
